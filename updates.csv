@@ -1127,6 +1127,23 @@ date;region;route;root;description
 2022-09-05;Cyprus;D30 (Gemikonagi);cyp.d30;Route merged into main route
 2022-09-05;Cyprus;D65;cyp.d65;Route added
 2015-07-17;Cyprus;A9;cyp.a009;Route extended at west end from F919 to B9
+2026-11-29;Czechia;II373 (Brno);cze.ii373;Route truncated at north end from Benešov to II150
+2026-11-29;Czechia;II390 (Nedvědice);cze.ii390ned;Route truncated at west end from Drahonín to II385
+2026-11-28;Czechia;II298;cze.ii298;Route relocated from through Býšť and Rokytno, and onto eastern bypass between Býšť (I35) and D35
+2026-11-28;Czechia;I36;cze.i036;Route relocated from through Sezemice, and onto southen bypass from west of Sezemice to III32253 east of D35
+2026-11-28;Czechia;I9 (Main);cze.i009;Route relocated from through Svor, and onto eastern bypass between north of Svor and I13
+2026-11-28;Czechia;I46 (Opava);cze.i046opa;New Route
+2026-11-28;Czechia;I57 (Krnov);cze.i057krn;New Route (split off from main route)
+2026-11-28;Czechia;I57 (Valašské Meziříčí);cze.i057;Route truncated at north end from the Polish border to southern Opava bypasse, and reextended onto southern Opava bypass to I11 (former II461)
+2026-11-28;Czechia;II443;cze.ii443;Route truncated at east end from I46 to II461
+2026-11-28;Czechia;II461;cze.ii461;Route truncated at east end from I11 to east of Otice (I46)
+2026-11-28;Czechia;II464;cze.ii464;Route relocated from Bílovecká and Janská, and onto southern Opava bypass and Hradecká between I57 south of Kylešovice, and I46 in Opava
+2026-11-28;Czechia;D3 (České Budějovice);cze.d003;Route extended at south end from exit 159 to exit 165
+2026-11-28;Czechia;E55;cze.e55;Route relocated from through Kaplice, and onto D3 between D3's exit 159 and exit 165
+2026-11-28;Czechia;I3 (Kaplice);cze.i003;Route truncated at north end from II157 to II154 (II603 now)
+2026-11-28;Czechia;II154;cze.ii154;Route extended at west end from I3 to D3
+2026-11-28;Czechia;II603 (České Budějovice);cze.ii603;Route extended at south end from II157 to II154 (former I3)
+2026-11-28;Czechia;D11 (Královec);cze.d011kra;New Route
 2026-10-25;Czechia;E442;cze.e442;Route relocated from through Hranice, and onto D1, D48 and I57 from D1's exit 296 and Lešná
 2026-10-25;Czechia;I47 (Hranice na Moravě);cze.i047;Route truncated at east end from Odry to Bělotín (II647 now)
 2026-10-25;Czechia;I48 (Nový Jičín);cze.i048;Route truncated at west end from Bělotín to Nový Jičín
@@ -2710,6 +2727,7 @@ date;region;route;root;description
 2015-12-21;(Germany) Mecklenburg-Western Pomerania;A14;deumv.a014;Route extended at south end from exit 7 to exit 9
 2015-09-15;(Germany) Mecklenburg-Western Pomerania;E22;deumv.e22;Route truncated at east end from Trelleborger Strasse to B96/B96b junction
 2015-09-15;(Germany) Mecklenburg-Western Pomerania;E22;deumv.e22;Route extended at east end from B96/B96b junction to the Sassnitz-Trelleborg ferry
+2026-11-29;(Germany) North Rhine-Westphalia;B58 (Wesel);deunw.b058wes;New Route
 2026-08-22;(Germany) North Rhine-Westphalia;L616;deunw.l616;Route extended at west end from L823 to L954
 2026-08-22;(Germany) North Rhine-Westphalia;L828 (Horn);;Route deleted
 2026-08-22;(Germany) North Rhine-Westphalia;L954 (Main);deunw.l954;Route truncated at north end from B239 to B1, route through Horn was downgraded
@@ -3997,6 +4015,7 @@ date;region;route;root;description
 2015-07-17;Jamaica;T1;jam.t001;Route extended at west end from temporary terminus at Free Town to the A2 at Denbigh
 2015-07-17;Jamaica;T2;jam.t002;New route
 2015-07-17;Jamaica;T3;jam.t003;New route
+2026-11-22;Japan;E51 (Ibaraki);jpn.e051iba;Route extended south to exit 15
 2026-11-12;Japan;C4;jpn.c004;Route extended south to exit 92
 2026-11-12;Japan;E80;jpn.e080;Route extended east to exit 9, removed direct connection to E49
 2026-10-16;Japan;E5 (Otonaka);jpn.e005oto;New route
@@ -4977,6 +4996,9 @@ date;region;route;root;description
 2018-08-13;North Macedonia;Avtopatishta Prijatelstvo;mkd.avtpri;New Route
 2018-08-13;North Macedonia;Avtopatishta Majka Tereza;mkd.avtmajter;New Route
 2018-08-13;North Macedonia;Avtopatishta Goce Delchev;mkd.avtgocedel;New Route
+2026-11-29;Norway;Stjørdal - Åsen Motorveien;nor.stjasenmot;New Route
+2026-11-29;Norway;E6;nor.e6;Route relocated onto new Stjørdal - Åsen Motorveien between exit 50 Kvithammerkrysset and exit 51a Hammerkrysset
+2026-11-29;Norway;Rv85;nor.rv085;Route relocated onto new alignment between Fv850 and E10
 2026-11-07;Norway;Fv415;nor.fv415;Route relocated onto new alignment through between Fv3698 at Simonstad and Hövde
 2026-09-06;Norway;Stavanger Motorveien;nor.stamot;Route extended at south end from exit 27 to exit 26
 2026-05-23;Norway;E6;nor.e6;Route relocated from through Trofors and onto new bypass between Fv7335 and Rv73
@@ -7610,6 +7632,8 @@ date;region;route;root;description
 2018-10-13;Sri Lanka;AH43;lka.ah043;New Route
 2018-10-13;Sri Lanka;AH43 (Kandy branch);lka.ah043kan;New Route
 2018-10-13;Sri Lanka;AH44;lka.ah044;New Route
+2026-11-29;Sweden;E45;swe.e45;Route relocated from through Sveg and onto eastern bypass between Z509 in Älvros and R84
+2026-11-29;Sweden;R84;swe.r084;Route relocated from through Älvros and onto eastern bypass of Sveg between E45 and L509 in Sveg
 2026-10-04;Sweden;R19;swe.r019;Route relocated from through Bössebacken and onto western bypass between M2044 and M2045
 2025-12-25;Sweden;Lund - Kristianstad motorvägen (Linderöd);swe.lundkrimotlin;Route truncated at east end from exit 41 to exit 38
 2025-12-25;Sweden;Kristianstad - Karlshamn motorvägen;swe.krikarmot;Route extended at west end from M2080 to exit 38
@@ -10619,6 +10643,8 @@ date;region;route;root;description
 2015-11-20;(USA) New Mexico;US 70;nm.us070;In Lordsburg, route moved from I-10 between exits 22 and 24, and Main St. (NM 494), north to Motel Dr. (I-10BL)
 2015-11-02;(USA) New Mexico;US 380;nm.us380;Swapped locations of labels US285Trk and US70/285
 2015-11-02;(USA) New Mexico;US 70 Truck (Roswell);nm.us070trkros;Removed from southern part of relief route on the west side of Roswell and relocated onto northern part
+2026-11-26;(USA) New York;I-88;ny.i088;Relabeled exits from sequential to distance-based.
+2026-11-26;(USA) New York;NY 7;ny.ny007;Waypoint label I-88(4) moved from "Sanitaria Springs" exit in Colesville (now labeled I-88(8)) to "NY 369/Port Crane" exit in Fenton.
 2026-10-15;(USA) New York;I-81;ny.i081;Rerouted from old alignment through Downtown Syracuse (now I-81 BL) to an eastern bypass of Syracuse (formerly I-481). All other exits renumbered from sequential to distance-based.
 2026-10-15;(USA) New York;I-481;ny.i081;Route deleted (now part of I-81).
 2026-10-15;(USA) New York;I-81 BL (Syracuse);ny.i081blsyr;Route added.
@@ -11189,13 +11215,14 @@ date;region;route;root;description
 2017-09-06;(USA) Oregon;OR 99;or.or099;Restored route from I-5 onto Yoncalla-Drain routing.
 2017-09-06;(USA) Oregon;OR 99W;or.or099w;Truncated route from I-5(306) to I-5(294) to reflect signage and prepare for Oregon Highways dataset.
 2017-09-06;(USA) Oregon;OR 126;or.or126;Moved route from Bus 97 to US 97 in Redmond.
+2026-11-27;(USA) Pennsylvania;PA 896 Alternate Truck (Upper Oxford Township);pa.pa896alttrkupp;Route added.
 2026-11-20;(USA) Pennsylvania;PA 43;pa.pa043;Extended from 54 to 57.
 2026-11-17;(USA) Pennsylvania;PA 441;pa.pa441;Realigned at northern terminus between SycSt and PaxSt to follow 28th Street to PaxSt. 
 2026-11-16;(USA) Pennsylvania;I-83;pa.i083;Moved 44A to new interchange at PA 230 that is now partially opened.  The old 44A at 13th Street has been relabeled Old44A, and an asterisk will be added once that interchange is fully closed and replaced by the new interchange at PA 230.
 2026-07-30;(USA) Pennsylvania;I-99 (Mansfield, Pennsylvania);pa.i099man;New route being signed concurrent with US 15 from I-180/US 220 in Williamsport to the PA/NY border
 2026-07-30;(USA) Pennsylvania;I-99 Future (Mansfield);pa.i099man;Route deleted (replaced by I-99 north of I-180 along US 15, US 220 section is still solely US 220 indefinitely)
-2026-01-04;(USA) Pennsylvania;PA 152 Alternate Truck (Prospectville);pa.pa152alttrkpro;Route added
-2026-01-04;(USA) Pennsylvania;PA 532 Alternate Truck (Newtown);pa.pa532alttrknew;Route added
+2026-01-04;(USA) Pennsylvania;PA 152 Alternate Truck (Prospectville);pa.pa152alttrkpro;Route added.
+2026-01-04;(USA) Pennsylvania;PA 532 Alternate Truck (Newtown);pa.pa532alttrknew;Route added.
 2025-11-08;(USA) Pennsylvania;PA 722 Alternate Truck (East Petersburg);pa.pa722alttrkeas;Route added (westbound route only that follows PA 72 to PA 283 back to PA 722).
 2025-09-28;(USA) Pennsylvania;US 30 Business Alternate Truck (Sadburysville);pa.us030bustrksad;Route added.
 2025-05-25;(USA) Pennsylvania;PA 82 Alternate Truck (Coatesville);pa.pa082alttrkcoa;Route added.
@@ -11637,6 +11664,9 @@ date;region;route;root;description
 2015-11-29;(USA) Tennessee;US 641;tn.us641;Extended southward from the former ending intersection with I-40 along TN 69 & TN 114 to a new southern terminus at US 64
 2015-10-25;(USA) Tennessee;I-269;tn.i269;Route added
 2015-10-25;(USA) Tennessee;I-269 Future (Memphis, TN);tn.i269futmem;Extended southward from the interchange with TN 57 to a newly opened interchange with I-269 (Exit 2)
+2026-11-27;(USA) Texas;US 190 Business (Rogers, TX);tx.us190busrog;New route.
+2026-11-27;(USA) Texas;TX 36;tx.tx036;Re-routed on the new bypass around Rogers, TX.
+2026-11-27;(USA) Texas;US 190;tx.us190;Re-routed on the new bypass around Rogers, TX.
 2026-11-17;(USA) Texas;Westpark Tollway;tx.westlwy;Extended west from FM359/1463 to FM359_N.
 2026-10-26;(USA) Texas;TX Spur 465;;Route deleted
 2026-08-29;(USA) Texas;US 62 (El Paso, TX);tx.us062elp;S El Paso St half of El Paso/Stanton couplet removed in El Paso, with both directions now only following S Stanton St.
@@ -12043,6 +12073,7 @@ date;region;route;root;description
 2016-11-26;(USA) Washington;WA 92;wa.wa092;East end removed from Granite Falls Highway between Quarry Road and Granite Avenue, and relocated onto Quarry Road between Granite Falls Highway and Mountain Loop Highway
 2016-07-28;(USA) Washington;I-90 Business Loop (Spokane Valley);wa.i090blspo;Route added
 2016-05-01;(USA) Washington;US 395 Future (Spokane);wa.us395futspo;New Route
+2026-11-27;(USA) West Virginia;WV 243;wv.wv243;Added route.
 2026-06-26;(USA) West Virginia;US 48;wv.us048;Route rerouted off of US 219 between just north of Elkins and downtown Parsons (with US 219 remaining on the original alignment), and onto a new 4-lane freeway alignment between the points of US219_ElkN & US219_ParS.
 2026-06-26;(USA) West Virginia;WV 72;wv.wv072;Route rerouted off of now removed 2-lane road in vicinity of the new US 48 interchange north of Parsons, and onto a new eastern alignment between the points of *OldWV72_S & CR1.
 2026-06-24;(USA) West Virginia;US 340;wv.us340;Route rerouted off of former 2-lane road in Rippon, and onto a new 4-lane bypass between the points of *OldUS340_S & OldUS340_N.
