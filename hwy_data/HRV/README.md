@@ -10,6 +10,7 @@
 - https://narodne-novine.nn.hr/clanci/sluzbeni/2022_04_41_510.html
 - https://narodne-novine.nn.hr/clanci/sluzbeni/2023_06_59_1004.html
 - https://narodne-novine.nn.hr/clanci/sluzbeni/2024_07_86_1514.html
+- https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_124_1482.html
 - https://geoportal.hrvatske-ceste.hr
 
 
