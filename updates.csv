@@ -1,5 +1,6 @@
 date;region;route;root;description
 2025-05-09;(China) Guangdong;Rt10;chngd.rt010;HKG Rt 10 extended to Guangdong to milepost 0.
+2026-12-04;Hong Kong;Rt6;hkg.rt006;Eastern and western sections connected, former Rt6W merged into Rt6.
 2025-05-09;Hong Kong;Rt6;hkg.rt006w;Rt 6, Central Kowloon Bypass (Yau Ma Tei Section) added
 2025-04-19;Albania;SH45;alb.sh045;Route truncated at west end from SH6 to SH50 (SH50 now)
 2025-04-19;Albania;SH50;alb.sh050;Route extended at north end from SH45 to SH6 (former SH45)
@@ -58,6 +59,11 @@ date;region;route;root;description
 2026-05-31;Armenia;M17;;Route deleted
 2026-01-22;(Australia) Australia Capital Territory ;M23;ausact.m023;Route truncated at south end from southern A23 junction to A23 (Canberra Avenue) junction in Fyshwick
 2021-01-14;(Australia) Australia Capital Territory;A23;ausact.a023;Route extended at south end from northern junction with State Circle to NSW border
+2026-12-17;(Australia) New South Wales;M1 (Coffs Harbour);ausnsw.m001cof;Route added
+2026-12-17;(Australia) New South Wales;A1 (Coffs Harbour);ausnsw.a001woo;Route truncated at south end from B78 to southern junction with Solitary Islands Way and route renamed as Woolgoolga portion
+2026-12-17;(Australia) New South Wales;A1 (Boambee);ausnsw.a001boa;Route added
+2026-12-10;(Australia) New South Wales;M15;ausnsw.m015;Route extended at north end from Standen Drive to B84
+2026-12-10;(Australia) New South Wales;A15;ausnsw.a015;Route truncated at south end from Standen Drive to B84 and route removed from Maitland Road, George Road and Hilltop Road between Maitland Road and Hilltop Road
 2026-11-21;(Australia) New South Wales;A37;ausnsw.a037;Route removed from A15, Croudace Street and Lookout Road and relocated onto Newcastle Inner City Bypass between A15 and McCaffrey Drive
 2026-09-15;(Australia) New South Wales;M1 (Hawksbury River);ausnsw.m001haw;Route extended at north end from B68 to Richardson Road
 2026-09-15;(Australia) New South Wales;A1 (Buladulah);ausnsw.a001bul;Route truncated at south end from B68 to Richardson Road
@@ -1133,6 +1139,9 @@ date;region;route;root;description
 2022-09-05;Cyprus;D30 (Gemikonagi);cyp.d30;Route merged into main route
 2022-09-05;Cyprus;D65;cyp.d65;Route added
 2015-07-17;Cyprus;A9;cyp.a009;Route extended at west end from F919 to B9
+2026-12-17;Czechia;D35 (Hořice);cze.d035opa;Route extended from Sadová to D11, and merged into Hradec Králové segment
+2025-12-17;Czechia;E442;cze.e442;Route relocated from I35, and onto new D35 between D11 and Sadová
+2026-12-17;Czechia;II635 (Hořice);cze.ii635hor;Route extended at east end from Sadová to D11
 2026-11-29;Czechia;II373 (Brno);cze.ii373;Route truncated at north end from Benešov to II150
 2026-11-29;Czechia;II390 (Nedvědice);cze.ii390ned;Route truncated at west end from Drahonín to II385
 2026-11-28;Czechia;II298;cze.ii298;Route relocated from through Býšť and Rokytno, and onto eastern bypass between Býšť (I35) and D35
@@ -3730,6 +3739,9 @@ date;region;route;root;description
 2021-11-21;Iran;AH72;irn.ah072;Route reentered
 2021-11-21;Iran;AH88;irn.ah088;Route added
 2020-02-22;Iran;F3 (Tehran);irn.f003teh;Route added
+2026-12-10;Ireland;R117;irl.r117;Route removed from Enniskerry Road and relocated onto Glenamuck Link Distributor Road between northern and southern junctions with L3021
+2026-12-10;Ireland;R117 (Carrickmines);irl.r117car;Route added
+2026-12-10;Ireland;R842;irl.r842;Route truncated from junction with R117 in Kilternan to junction with R117 in Carrickmines
 2026-09-16;Ireland;N28;irl.n028;Route truncated at east end from Ringaskiddy Harbour to what is now the western junction with L2545, and route extended at east end from western junction with L2545 to eastern junction with L2545
 2026-09-16;Ireland;N28 (Ringaskiddy);irl.n028;Route deleted (now part of main N28)
 2026-09-16;Ireland;R613;irl.r613;Route truncated at east end from old N28 to new N28
@@ -4207,6 +4219,11 @@ date;region;route;root;description
 2015-07-15;(Kazakhstan) Soltustik Kazakhstan;E123;;Deleted route
 2015-07-15;(Kazakhstan) Soltustik Kazakhstan;E125;;Deleted route
 2015-07-15;(Kazakhstan) Soltustik Kazakhstan (Alekseevka);E125;;Deleted route
+2026-12-10;Korea, South;Ex14 (Sinwon-myeon);kor.ex014sin;Route added
+2026-12-10;Korea, South;Ex14 (Miryang);kor.ex014;Route extended at west end from exit 8 to exit 6
+2026-12-10;Korea, South;Ex32;kor.ex032;Route extended at west end from exit 1 to exit 5
+2026-12-10;Korea, South;Ex60;kor.ex060;Route extended at west end from Misa to Ex100
+2026-12-10;Korea, South;Ex400 (Deojeong);kor.ex400deo;Route extended at north end from western exit 3 to western exit 6
 2025-11-23;Korea, South;Ex20 (Jeonju);kor.ex020jeo;Route extended at west end from eastern exit 4-1 to western exit 1
 2025-11-19;Korea, South;Ex65 (Cheonghamyeon);kor.ex065che;Route added
 2025-01-02;Korea, South;Ex29;kor.ex029;Route extended at the south end from exit 1 to exit 11
@@ -4983,6 +5000,8 @@ date;region;route;root;description
 2020-03-09;New Zealand;SH1 (Te Ika-a-Māui);nzl.sh001;Route removed from Great South Road and Gordonton Road and relocated onto Waikato Expressway between Great South Road and northern junction with SH1B
 2020-03-09;New Zealand;Thermal Explorer Highway;nzl.theexphwy;Route removed from Gordonton Road and Waikato Expressway and relocated onto Great South Road between Gordonton Road and the SH1 at Horotiu
 2020-03-09;New Zealand;Thermal Explorer Highway;nzl.theexphwy;Route removed from Waikato Expressway and relocated onto Cambridge Road, Hamilton Road, Victoria Street, Queen Street, Albert Street and Tirau Road between the SH1 west of Cambridge and the SH1 east of Cambridge
+2026-12-08;North Macedonia;Avtopatishta Kičevo - Ohrid (Izdeglavje);mkd.avtkicohr;Route extended at north end from Vrbjani to Izvor
+2026-12-08;North Macedonia;E65;mkd.e65;Route relocated onto new motorway alignment between Vrbjani and Izvor
 2025-09-08;North Macedonia;Avtopatishta Kičevo - Ohrid (Ohrid);mkd.avtkicohrohr;Route extended at north end from Podmolje to Klimeštani
 2025-07-14;North Macedonia;Avtopatishta Kičevo - Ohrid (Izdeglavje);mkd.avtkicohr;New route
 2025-07-14;North Macedonia;Avtopatishta Kičevo - Ohrid (Ohrid);mkd.avtkicohrohr;New route
@@ -5005,6 +5024,8 @@ date;region;route;root;description
 2018-08-13;North Macedonia;Avtopatishta Prijatelstvo;mkd.avtpri;New Route
 2018-08-13;North Macedonia;Avtopatishta Majka Tereza;mkd.avtmajter;New Route
 2018-08-13;North Macedonia;Avtopatishta Goce Delchev;mkd.avtgocedel;New Route
+2026-12-17;Norway;Berkåk - Soknedal Motorveien;nor.bersokmot;New Route
+2026-12-17;Norway;E6;nor.e6;Route relocated onto new Berkåk - Soknedal Motorveien between Berkåk and *OldE6 south of Soknedal
 2026-11-29;Norway;Stjørdal - Åsen Motorveien;nor.stjasenmot;New Route
 2026-11-29;Norway;E6;nor.e6;Route relocated onto new Stjørdal - Åsen Motorveien between exit 50 Kvithammerkrysset and exit 51a Hammerkrysset
 2026-11-29;Norway;Rv85;nor.rv085;Route relocated onto new alignment between Fv850 and E10
@@ -5268,6 +5289,8 @@ date;region;route;root;description
 2025-03-24;Philippines;E2;phl.e002;Route truncated at north end from E1 to N1/N145 (continuation now mapped as PHL Sky)
 2025-03-24;Philippines;E5;phl.e005;Route extended west from N130 to N120
 2021-12-14;Philippines;E2;phl.e002;Route extended at north end from N140 to E1
+2026-12-10;Poland;DK64;pol.dk064;Route truncated at west end from Ulica Stawiskowska to Elzbiecin and route extended at west end from Elzbiecin to S61
+2026-12-10;Poland;DK64 (Marianów);pol.dk064;Route deleted (now part of main route)
 2026-11-30;Poland;S3;pol.s003;Route extended from exit 57 to Czech border
 2026-11-30;Poland;DK7 (Krakow);pol.dk007;Route extended from A4 exit R6 to A4 exit R9
 2026-10-30;Poland;S7 (Warszawa);pol.s007;Route extended at south end from exit 112 to exit R9
@@ -6322,6 +6345,7 @@ date;region;route;root;description
 2015-11-25;Portugal;A38;prt.a038;New Route
 2015-11-25;Portugal;A39;prt.a039;New Route
 2015-11-25;Portugal;A40;prt.a040;New Route
+2026-12-17;Romania;A0;rou.a000;Route extended between A2 and DN2 and merged with A0Jil
 2026-09-02;Romania;A3 (Românași);rou.a003rom;New Route
 2026-09-02;Romania;A7;rou.a007;Route extended between exits 14 and 16 and merged with A7Foc
 2026-01-15;Romania;DNVO1V;rou.dnvo1v;New Route
@@ -9539,6 +9563,8 @@ date;region;route;root;description
 2015-08-03;(USA) Indiana;US 24;in.us024;Relocated from Monticello Road onto Hoosier Heartland Highway between MonRd_W and MonRd_E
 2015-08-03;(USA) Indiana;US 31;in.us031;Relocated from Dixie Highway onto freeway between exit 240 and 246
 2015-08-03;(USA) Indiana;US 35;in.us035;Relocated from Monticello Road and onto Hoosier Heartland Highway between MonRd_W and MonRd_E
+2026-12-15;(USA) Iowa;US 218;ia.us218;Removed from old four-lane alignment north of Janesville between now-closed *CRV14 and *EagAve and relocated onto new four-lane alignment just to the west. New exit for 260th Street is 197.
+2026-12-15;(USA) Iowa;IA 27;ia.ia027;Removed from old four-lane alignment north of Janesville between now-closed *CRV14 and *EagAve and relocated onto new four-lane alignment just to the west. New exit for 260th Street is 197.
 2026-10-27;(USA) Iowa;US 61;ia.us061;Relocated onto new four-lane alignment just east of the present alignment between Mediapolis and County Road H16. Points at either end of old route are OldUS61_Med and 30thSt
 2026-10-27;(USA) Iowa;IA 78;ia.ia078;Extended slightly eastward along County Road H22 to new US 61, old end renamed US61->OldUS61 with original kept as alt label, east endpoint labeled US61/H22
 2026-02-06;(USA) Iowa;US 18 Business (McGregor);;Route deleted
@@ -12092,6 +12118,7 @@ date;region;route;root;description
 2016-11-26;(USA) Washington;WA 92;wa.wa092;East end removed from Granite Falls Highway between Quarry Road and Granite Avenue, and relocated onto Quarry Road between Granite Falls Highway and Mountain Loop Highway
 2016-07-28;(USA) Washington;I-90 Business Loop (Spokane Valley);wa.i090blspo;Route added
 2016-05-01;(USA) Washington;US 395 Future (Spokane);wa.us395futspo;New Route
+2026-12-09;(USA) West Virginia;WV 817;wv.wv817;Route rerouted off former US 35 connector segment (pavement fully removed), and rerouted onto recently rebuilt former historical US 35 alignment between the points of JDHMemBrg & *OldWV817.
 2026-11-27;(USA) West Virginia;WV 243;wv.wv243;Added route.
 2026-06-26;(USA) West Virginia;US 48;wv.us048;Route rerouted off of US 219 between just north of Elkins and downtown Parsons (with US 219 remaining on the original alignment), and onto a new 4-lane freeway alignment between the points of US219_ElkN & US219_ParS.
 2026-06-26;(USA) West Virginia;WV 72;wv.wv072;Route rerouted off of now removed 2-lane road in vicinity of the new US 48 interchange north of Parsons, and onto a new eastern alignment between the points of *OldWV72_S & CR1.
