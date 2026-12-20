@@ -1139,6 +1139,9 @@ date;region;route;root;description
 2022-09-05;Cyprus;D30 (Gemikonagi);cyp.d30;Route merged into main route
 2022-09-05;Cyprus;D65;cyp.d65;Route added
 2015-07-17;Cyprus;A9;cyp.a009;Route extended at west end from F919 to B9
+2026-12-17;Czechia;D35 (Hořice);cze.d035opa;Route extended from Sadová to D11, and merged into Hradec Králové segment
+2026-12-17;Czechia;E442;cze.e442;Route relocated from I35, and onto new D35 between D11 and Sadová
+2026-12-17;Czechia;II635 (Hořice);cze.ii635hor;Route extended at east end from Sadová to D11
 2026-11-29;Czechia;II373 (Brno);cze.ii373;Route truncated at north end from Benešov to II150
 2026-11-29;Czechia;II390 (Nedvědice);cze.ii390ned;Route truncated at west end from Drahonín to II385
 2026-11-28;Czechia;II298;cze.ii298;Route relocated from through Býšť and Rokytno, and onto eastern bypass between Býšť (I35) and D35
@@ -1766,6 +1769,7 @@ date;region;route;root;description
 2021-12-26;(France) Brittany;D137;frabre.d137;Route truncated at south end in Rennes from Rond-Point de la Robiquette to N136
 2015-09-09;(France) Brittany;Voie Express Rennes - St Malo;frabre.d013735;New Route
 2015-07-25;(France) Brittany;E3 (Rennes);frabre.e3ren;New Route
+2026-12-19;(France) Bourgogne-Franche-Comté;D64;frabfc.d006470;Route renamed to D64-70
 2026-04-12;(France) Bourgogne-Franche-Comté;N7;frabfc.n007;Route relocated from Route de Paris, and onto new parallel expressway alignment between Chantenay-Saint-Imbert and the border to Auvergne-Rhône-Alpes
 2025-02-01;(France) Bourgogne-Franche-Comté;N274;frabfc.m027421;Route renamed to M274-21
 2025-01-10;(France) Bourgogne-Franche-Comté;N5;frabfc.n005;Route relocated from through Poligny downtown, and onto Route Lons, Rue Jacques Coittier and Rue Travot between N83 and Place des Déportés
@@ -1955,8 +1959,11 @@ date;region;route;root;description
 2016-10-22;(France) Île-de-France;N104;fraidf.n104;Route extended at west end from A10 to N118
 2015-09-09;(France) Île-de-France;Boulevard Péripherique, Paris;fraidf.bp;New Route
 2015-07-25;(France) Île-de-France;A140;fraidf.a140;Route truncated at north end from N3 to exit 4
+2026-12-20;(France) Normandy;N338;franor.n338;Route truncated at north end from D938 to Rue Jacques Prévert, and reextended onto Pont Flaubert
+2026-12-20;(France) Normandy;N338 (Rouen);franor.n338;Route merged into main route
+2026-12-20;(France) Normandy;N1338;franor.n338;Route deleted, northern segment is N338 now
 2026-08-11;(France) Normandy;E5;franor.e5;Route truncated at west end from ferry terminal to D6015
-2026-02-02;(France) Normandy;N338 (Rouen);franor.n338rou;New Route
+2026-02-02;(France) Normandy;N338 (Rouen);franor.n338;New Route
 2026-01-13;(France) Normandy;D201-78;franor.d020178;New Route
 2022-09-03;(France) Normandy;N27;franor.n027;Route truncated at north end from D925 in Dieppe to D108 near Catteville (D927-76 now), and reextended to D23/D54 near Arques-la-Bataille
 2020-01-03;(France) Normandy;N15;;Route deleted
@@ -3445,6 +3452,48 @@ date;region;route;root;description
 2015-07-24;Hungary;M85;hun.m085;Route extended at west end from F85 to exit 16
 2015-07-24;Hungary;M85;hun.m085;Route extended at east end from exit 7 to M1
 2015-07-24;Hungary;M86;hun.m086;Route extended at south end from former southern junction with F86 to exit 80
+2026-12-19;Iceland;TH854;isl.th854;Route realigned to straighten out curves between points *OldTH854_LaxW and *OldTH854_LaxE, and also between points *OldTH854_MyvW and *OldTH854_MyvE
+2026-12-19;Iceland;TH841;;Route deleted (decommissioned)
+2026-12-19;Iceland;TH823;isl.th823;Route truncated at west end from old TH821 in Hrafnagil to new TH821 at bypass road.
+2026-12-19;Iceland;TH821;isl.th821;Route realigned onto new bypass of Hrafnagil between points *OldTH821_S and *OldTH821_N
+2026-12-19;Iceland;TH793;isl.th793;Route truncated to point Ska. The road over the mountains west of here is closed and no longer passable.
+2026-12-19;Iceland;TH624;isl.th624;Route extended west from Núpsvegur to Sæból
+2026-12-19;Iceland;TH612;isl.th612;Route realigned between points OldTH612_W and OldTH612_E
+2026-12-19;Iceland;TH607;isl.th607;Route extended west from TH606 to Árbær
+2026-12-19;Iceland;TH587;isl.th587;Route realigned east of point God, it now heads north from here to the end of the road heading north instead of east to TH59.
+2026-12-19;Iceland;TH426;;Route deleted. Much of road was destroyed by volcanic activity in 2024, what remains is no longer signed.
+2026-12-19;Iceland;TH318;;Route deleted. Entire former route is now part of extended TH304.
+2026-12-19;Iceland;TH304;isl.th304;Route extended west looping back around to meet TH1 again. Part of the extended portion is former TH318.
+2026-12-19;Icleand;TH266;isl.th266;Route removed from road heading west to Sólvellir south of point *OldTH266 and relocated onto road heading south to TH252.
+2026-12-19;Iceland;TH61;isl.th061;Route relocated onto new causeway between points OldTH61_HatW and OldTH61_HatE
+2026-12-19;Iceland;TH43;isl.th043;Route relocated onto new alignment between points *OldTH43_S and *OldTH43_N due to volcanic activity in 2024. If you visited the Blue Lagoon prior to 2024 and approached from the north you have the route as far as *OldTH43_N.
+2026-12-19;Iceland;TH889;isl.th889;New Route
+2026-12-19;Iceland;TH888;isl.th888;New Route
+2026-12-19;Iceland;TH868;isl.th868;New Route
+2026-12-19;Iceland;TH818;isl.th818;New Route
+2026-12-19;Iceland;TH817;isl.th817;New Route
+2026-12-19;Iceland;TH787;isl.th787;New Route
+2026-12-19;Iceland;TH755;isl.th755;New Route
+2026-12-19;Iceland;TH754;isl.th754;New Route
+2026-12-19;Iceland;TH727;isl.th727;New Route
+2026-12-19;Iceland;TH712 (Katadalur);isl.th712kat;New Route
+2026-12-19;Iceland;TH712;isl.th712;New Route
+2026-12-19;Iceland;TH706;isl.th706;New Route
+2026-12-19;Iceland;TH705;isl.th705;New Route
+2026-12-19;Iceland;TH623;isl.th623;New Route
+2026-12-19;Iceland;TH614;isl.th614;New Route
+2026-12-19;Iceland;TH594;isl.th594;New Route
+2026-12-19;Iceland;TH593;isl.th593;New Route
+2026-12-19;Iceland;TH581;isl.th581;New Route
+2026-12-19;Iceland;TH573;isl.th573;New Route
+2026-12-19;Iceland;TH566;isl.th566;New Route
+2026-12-19;Iceland;TH534;isl.th534;New Route
+2026-12-19;Iceland;TH532;isl.th532;New Route
+2026-12-19;Iceland;TH514;isl.th514;New Route
+2026-12-19;Iceland;TH513;isl.th513;New Route
+2026-12-19;Iceland;TH459;isl.th459;New Route
+2026-12-19;Iceland;TH457;isl.th457;New Route
+2026-12-19;Iceland;TH378;isl.th378;New Route
 2026-12-07;Iceland;TH249;isl.th249;Realigned at south end onto new road between TH1 and point *OldTH249.
 2026-12-07;Iceland;TH887;isl.th887;Heavily realigned at both ends, only the section between points OldTH887_A and OldTH887_B is shared with the pre-2026 alignment. This section is also pre-2021 TH862.
 2026-12-07;Iceland;TH984;isl.th984;Truncated at north end from physical end of road to end of public road at no trespassing sign.
@@ -5021,6 +5070,8 @@ date;region;route;root;description
 2018-08-13;North Macedonia;Avtopatishta Prijatelstvo;mkd.avtpri;New Route
 2018-08-13;North Macedonia;Avtopatishta Majka Tereza;mkd.avtmajter;New Route
 2018-08-13;North Macedonia;Avtopatishta Goce Delchev;mkd.avtgocedel;New Route
+2026-12-17;Norway;Berkåk - Soknedal Motorveien;nor.bersokmot;New Route
+2026-12-17;Norway;E6;nor.e6;Route relocated onto new Berkåk - Soknedal Motorveien between Berkåk and *OldE6 south of Soknedal
 2026-11-29;Norway;Stjørdal - Åsen Motorveien;nor.stjasenmot;New Route
 2026-11-29;Norway;E6;nor.e6;Route relocated onto new Stjørdal - Åsen Motorveien between exit 50 Kvithammerkrysset and exit 51a Hammerkrysset
 2026-11-29;Norway;Rv85;nor.rv085;Route relocated onto new alignment between Fv850 and E10
@@ -10656,6 +10707,7 @@ date;region;route;root;description
 2017-05-01;(USA) New Jersey;NJ 15;nj.nj015;South end removed from Clinton St (including a demolished section underpassing US 46) and Bergen St between Richboynton Rd and US 46 at Bergen St, and relocated onto a southwesterly realignment of Clinton St between Richboynton Rd and an at-grade T-intersection with US 46.
 2016-11-16;(USA) New Jersey;NJ 18;nj.nj018;Extended north from Buckingham Drive to I-287
 2016-11-16;(USA) New Jersey;NJ 19;nj.nj019;South end removed from the Garden State Parkway access ramps between The Broad Street ramps and the Garden State Parkway, and relocated onto Broad Street between the GSP ramps and Colfax Avenue
+2026-10-26;(USA) New Mexico;NM 169;nm.nm169;North end extended about 1.3 mi, from waypoint OldNEnd to end of state maintenance
 2026-08-13;(USA) New Mexico;NM 31;nm.nm031;Near Loving, route moved from Potash Mines Rd. west of *OldNM31 southeast to new alignment
 2026-08-13;(USA) New Mexico;US 285;nm.us285;Near Loving, waypoint NM31 moved southeast 0.31 mile to new NM 31 intersection
 2025-02-25;(USA) New Mexico;NM 65;nm.nm065;In El Porvenir, route removed from FR263, and extended west along FR261 from FR263 to Porvenir Canyon Trail
