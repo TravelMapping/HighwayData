@@ -63,10 +63,7 @@ FRA-74 = `HSa` = Haute-Savoie
 - `D56`, `D128` and `D540` signs at Boulevard de l'Europe in Montélimar disappeared between 2019 and 2020 according to GSV. I assume that the same happened to other routes like `D4` where 2020 GSV is not available; routes truncated to outer ring road
 
 *FRA-38 - Isère:*
-- `D36` (Chasse-sur-Rhône) extends at west end according to wikisara and GM but not according to GSV and OSM. Signs have been removed between 2008 an 2015 according to GSV.
-- `D41I` should be `D41L` according to wikisara and GM but it is clearly signed as `D41I` on GSV. OSM confirms it. Note: upper case letters are generally used.
-- `D63I` should be `D65L` according to wikisara and GM but it is clearly signed as `D65I` on GSV - with lower case `i`. OSM confirms it. Only exception with lower case index.
-- `D208` should extend through Bourgoin-Jallieu according to wikisara and GM but OSM indicates it being `D522` and 2019 GSV doesn't show anything being signed.
+- `D41I` should be `D41L` according to wikisara and GM but it is clearly signed as `D41I` on GSV (km post). OSM confirms it. Note: upper case letters are generally used.
 
 *FRA-42 - Loire:*
 - `N7` from Roanne to Lyon was downgraded with the opening of A89 in 2018 according to wikisara but no new numbering is known. December 2020 GSV still indicates `N7`. Drafted as route departement `N7`.
