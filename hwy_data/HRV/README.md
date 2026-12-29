@@ -23,8 +23,7 @@
 - `D542` routing unknown, not in HB; status end of 2026: not yet u/c
 - `D545` should be extended to D228, extension not in HB; status end of 2026: not yet u/c
 - `D556` appeared on th 2026 route log, not in HB; not yet u/c
-- `Z2268`appeared on the 2024 route log (0.3km), seems to be a future route from `D41` to the Hungarian border, not in HB
-- `Z3305`appeared on the 2024 route log (16.3km), seems to be a future route, not in HB
-- `Z4302`appeared on the 2024 route log (1.4km), seems to be a future route, not in HB
-- `Z5219`appeared on the 2024 route log (7.9km), seems to be a future route (Novi Vinodolski bypass?) or old `D8`/`D99`(?), not in HB
-- `Z6267`appeared on the 2024 route log (0.5km), exact location unknown, not in HB
+- `Z2268` appeared on the 2024 route log (0.3km), seems to be a future route from `D41` to the Hungarian border, not in HB; status end of 2026: likely to be opened in 2027
+- `Z3305` to be extended at north end to L3119, likely to be opened in 2027 or 2028
+- `Z4302` appeared on the 2024 route log (1.4km), seems to be a future route, not in HB; status end of 2026: u/c, to be opened 2027
+- `Z5219` appeared on the 2024 route log (7.9km), seems to be a future route, not in HB; status end of 2026: not yet u/c
