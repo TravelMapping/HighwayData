@@ -56,6 +56,8 @@ date;region;route;root;description
 2026-05-31;Armenia;M17;;Route deleted
 2026-01-22;(Australia) Australia Capital Territory ;M23;ausact.m023;Route truncated at south end from southern A23 junction to A23 (Canberra Avenue) junction in Fyshwick
 2021-01-14;(Australia) Australia Capital Territory;A23;ausact.a023;Route extended at south end from northern junction with State Circle to NSW border
+2027-01-01;(Australia) New South Wales;A39;ausnsw.a039;Route removed from B84 and Bourke Street and relocated onto Newell Highway between (moved) B84 and southern junction with Bourke Street
+2027-01-01;(Australia) New South Wales;B84;ausnsw.b084;Route extended at west end from Bourke Street (formerly A39) to A39 (moved to Newell Highway)
 2026-12-17;(Australia) New South Wales;M1 (Coffs Harbour);ausnsw.m001cof;Route added
 2026-12-17;(Australia) New South Wales;A1 (Coffs Harbour);ausnsw.a001woo;Route truncated at south end from B78 to southern junction with Solitary Islands Way and route renamed as Woolgoolga portion
 2026-12-17;(Australia) New South Wales;A1 (Boambee);ausnsw.a001boa;Route added
@@ -4336,6 +4338,8 @@ date;region;route;root;description
 2015-07-15;(Kazakhstan) Soltustik Kazakhstan;E123;;Deleted route
 2015-07-15;(Kazakhstan) Soltustik Kazakhstan;E125;;Deleted route
 2015-07-15;(Kazakhstan) Soltustik Kazakhstan (Alekseevka);E125;;Deleted route
+2026-12-31;Korea, South;Ex32;kor.ex032;Route extended at west end from exit 5 to exit 4
+2026-12-31;Korea, South;Ex255;kor.ex255;Route added
 2026-12-10;Korea, South;Ex14 (Sinwon-myeon);kor.ex014sin;Route added
 2026-12-10;Korea, South;Ex14 (Miryang);kor.ex014;Route extended at west end from exit 8 to exit 6
 2026-12-10;Korea, South;Ex32;kor.ex032;Route extended at west end from exit 1 to exit 5
@@ -4531,6 +4535,7 @@ date;region;route;root;description
 2015-09-24;Luxembourg;A7;lux.a007;Route extended at south end from exit 2 to A1
 2015-09-24;Luxembourg;A7 (Lëtzebuerg);;Route merged into main A7
 2015-09-24;Luxembourg;E421;lux.e421;Route removed from N7 and N11 and onto A7 between A7 exits 1 and 2
+2026-12-31;Malaysia;E27;mys.e027;Route added
 2025-02-27;Malaysia;AH150;mys.ah150;extended from Tawau to the Indonesian border, a short piece was dropped in Tawau, and is partly still mapped as FT13
 2025-02-23;Malaysia;AH140;mys.ah140;realigned off FT4 and onto FT67/76 via Pengkalan Hulu, realigned to follow FT4 rather than FT8 east of Machang
 2024-02-12;Malaysia;E32Ban;;new route
@@ -5406,6 +5411,13 @@ date;region;route;root;description
 2025-03-24;Philippines;E2;phl.e002;Route truncated at north end from E1 to N1/N145 (continuation now mapped as PHL Sky)
 2025-03-24;Philippines;E5;phl.e005;Route extended west from N130 to N120
 2021-12-14;Philippines;E2;phl.e002;Route extended at north end from N140 to E1
+2026-12-31;Poland;S11 (Koszalin);pol.s011kos;Route extended at south end from exit 6 to DK11
+2026-12-31;Poland;S11 (Szczecinek);pol.s011kos;Route deleted (merged into Kozalin section)
+2026-12-31;Poland;S19 (Bielsk Podlaski);pol.s019bie;Route extended at south end from exit 17 to DK19 at Franopol
+2026-12-31;Poland;DK11 (Koszalin);pol.s011kos;Route deleted (merged into DW165)
+2026-12-31;Poland;DK19 (Miedzyrzec Podlaski);pol.dk019mie;Route truncated at north end from S19 exit 16 to S19 at Franopol
+2026-12-31;Poland;DK25;pol.dk025;Route extended at west end from southern junction with DW165 (former DK11 junction) to southern junction with R171
+2026-12-31;Poland;DW165;pol.dw165;Route extended at south end from eastern junction with DK25 to S11 exit 8
 2026-12-10;Poland;DK64;pol.dk064;Route truncated at west end from Ulica Stawiskowska to Elzbiecin and route extended at west end from Elzbiecin to S61
 2026-12-10;Poland;DK64 (Marianów);pol.dk064;Route deleted (now part of main route)
 2026-11-30;Poland;S3;pol.s003;Route extended from exit 57 to Czech border
@@ -6685,6 +6697,12 @@ date;region;route;root;description
 2015-08-21;Russia;E77 (Pskov);rus.e77;New Route
 2015-08-21;Russia;E95;rus.e95;New Route
 2015-08-21;Russia;E97;rus.e97;New Route
+2026-12-31;Serbia;A5;srb.a005;Route extended at west end from exit 8 to A2
+2026-12-31;Serbia;A5 (Cacak);srb.a005;Route deleted (merged into main A5)
+2026-12-31;Serbia;M7;srb.m007;Route extended at west end from R158 to A1 and at east end from  to B34 at Radosevac
+2026-12-31;Serbia;M7 (Veliko Gradiste);srb.m007;Route deleted (merged into main M7)
+2026-12-31;Serbia;E761;srb.e761;Route removed from R260, B24 and B22 and relocated onto A5 between A5 exits 8 and 10
+2026-12-31;Serbia;B33;srb.b033;Route truncated at west end from A1 to M7
 2026-09-22;Serbia;M15;srb.m015;Route extended at west end from exit 3 to exit 4
 2026-06-26;Serbia;A5 (Cacak);srb.a005cac;Route added
 2026-06-26;Serbia;E761;srb.e761;Route removed from B22 and relocated onto A5 between B22_N and A2 exit 6
